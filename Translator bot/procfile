@@ -1,0 +1,1 @@
+worker: python transli_bot.py
